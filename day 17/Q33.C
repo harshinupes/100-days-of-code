@@ -3,6 +3,7 @@
 int main() {
     int n, original, remainder, sum = 0, digits = 0, temp;
 
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     if (n < 0) {
